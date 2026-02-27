@@ -1,0 +1,20 @@
+Package: new
+Title: Tools for Reading, Summarizing, and Mapping FARS Accident Data
+Version: 0.0.0.9000
+Author: Mitashri Chaudhuri <mitashri.chaudhri@cheors.com>
+Maintainer: Mitashri Chaudhuri <mitashri.chaudhri@cheors.com>
+Description: Provides helper functions to work with the U.S. Fatality Analysis Reporting System (FARS) accident data, 
+    including generating standardized file names, reading compressed CSV files, summarizing accidents by year and month, 
+    and mapping accident locations by state. Functions include filename creation, robust file loading, yearly data extraction, 
+    monthly aggregation, and geographic visualization.
+License: GPL (>= 2)
+Imports: dplyr, graphics, maps, readr, tidyr
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr

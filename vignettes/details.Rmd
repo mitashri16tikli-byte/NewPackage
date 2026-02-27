@@ -1,0 +1,19 @@
+---
+title: "Details of Accident Data Package"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{FARS Accident Data Exploration}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(new)
+```
